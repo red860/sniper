@@ -2,124 +2,59 @@
   "42919949434965": true,
   "46856396701781": true,
   "48139719639278": false,
-  "52746741285201": true,
+  "52746741285201": false,
   "54320751280470": true,
   "54507275026769": false,
   "54783936069969": false,
   "65002043113849": false,
   "_health": {
-    "7th City Collectables (8.2/10)": {
-      "fail_streak": 25,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
     "Alchemists Workshops - Cheshire (9.1/10)": {
-      "fail_streak": 8596,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Beanie Games (9.8/10)": {
-      "fail_streak": 17,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Bulwark Games - Wirral (9.0/10)": {
-      "fail_streak": 19,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Card Goblin (8.9/10)": {
-      "fail_streak": 22,
+      "fail_streak": 8607,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Chaos Cards (9.6/10)": {
-      "fail_streak": 8596,
+      "fail_streak": 8607,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Chief Cards (9.4/10)": {
-      "fail_streak": 8596,
+      "fail_streak": 8607,
       "last_error": "HTTP 403",
       "warned": true
-    },
-    "Collectors Edge (9.1/10)": {
-      "fail_streak": 25,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Double Sleeved (9.4/10)": {
-      "fail_streak": 3,
-      "last_error": "HTTP 403",
-      "warned": false
     },
     "Game Summon (8.7/10)": {
-      "fail_streak": 8596,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Gathering Games (9.2/10)": {
-      "fail_streak": 25,
+      "fail_streak": 8607,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Goblin Gaming - Northwich (9.7/10)": {
-      "fail_streak": 6564,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "JustPlay - Liverpool (9.5/10)": {
-      "fail_streak": 11,
+      "fail_streak": 6575,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Magic Madhouse (9.5/10)": {
-      "fail_streak": 8596,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Obsidia TCG (8.8/10)": {
-      "fail_streak": 25,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Sports Cards Direct (8.5/10)": {
-      "fail_streak": 10,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "TGC Collectables (9.6/10)": {
-      "fail_streak": 3,
-      "last_error": "HTTP 403",
-      "warned": false
-    },
-    "The Card Vault (9.3/10)": {
-      "fail_streak": 6,
+      "fail_streak": 8607,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Total Cards - One Piece": {
-      "fail_streak": 17,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Travelling Man (9.9/10)": {
-      "fail_streak": 25,
+      "fail_streak": 28,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Unicorn Cards (8.4/10)": {
-      "fail_streak": 8596,
+      "fail_streak": 8607,
       "last_error": "HTTP 404",
       "warned": true
     },
     "Zatu - One Piece Boxes": {
-      "fail_streak": 4,
+      "fail_streak": 15,
       "last_error": "HTTP 403",
-      "warned": false
+      "warned": true
     },
     "Zatu - One Piece Pre-orders": {
-      "fail_streak": 9,
+      "fail_streak": 20,
       "last_error": "HTTP 403",
       "warned": true
     }
