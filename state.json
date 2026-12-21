@@ -10,53 +10,38 @@
   "68473987072333": false,
   "_health": {
     "Alchemists Workshops - Cheshire (9.1/10)": {
-      "fail_streak": 12431,
+      "fail_streak": 12442,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Chaos Cards (9.6/10)": {
-      "fail_streak": 12431,
+      "fail_streak": 12442,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Chief Cards (9.4/10)": {
-      "fail_streak": 12431,
+      "fail_streak": 12442,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Game Summon (8.7/10)": {
-      "fail_streak": 12431,
+      "fail_streak": 12442,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Goblin Gaming - Northwich (9.7/10)": {
-      "fail_streak": 10399,
+      "fail_streak": 10410,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Magic Madhouse (9.5/10)": {
-      "fail_streak": 12431,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Total Cards - One Piece": {
-      "fail_streak": 12,
+      "fail_streak": 12442,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Unicorn Cards (8.4/10)": {
-      "fail_streak": 3529,
+      "fail_streak": 3540,
       "last_error": "HTTP 404",
-      "warned": true
-    },
-    "Zatu - One Piece Boxes": {
-      "fail_streak": 12,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
-    "Zatu - One Piece Pre-orders": {
-      "fail_streak": 12,
-      "last_error": "HTTP 403",
       "warned": true
     }
   }
