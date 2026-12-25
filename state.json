@@ -9,118 +9,113 @@
   "65002043113849": false,
   "68473987072333": false,
   "_health": {
-    "7th City Collectables (8.2/10)": {
-      "fail_streak": 77,
-      "last_error": "HTTP 403",
-      "warned": true
-    },
     "Alchemists Workshops - Cheshire (9.1/10)": {
-      "fail_streak": 14224,
+      "fail_streak": 14250,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Beanie Games (9.8/10)": {
-      "fail_streak": 30,
+      "fail_streak": 3,
       "last_error": "HTTP 403",
-      "warned": true
+      "warned": false
     },
     "Bulwark Games - Wirral (9.0/10)": {
-      "fail_streak": 107,
+      "fail_streak": 2,
       "last_error": "HTTP 403",
-      "warned": true
+      "warned": false
     },
     "Card Goblin (8.9/10)": {
-      "fail_streak": 50,
+      "fail_streak": 24,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Chaos Cards (9.6/10)": {
-      "fail_streak": 14224,
+      "fail_streak": 14250,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Chief Cards (9.4/10)": {
-      "fail_streak": 14224,
+      "fail_streak": 14250,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Collectors Edge (9.1/10)": {
-      "fail_streak": 57,
+      "fail_streak": 4,
       "last_error": "HTTP 403",
-      "warned": true
+      "warned": false
     },
     "Double Sleeved (9.4/10)": {
-      "fail_streak": 38,
+      "fail_streak": 64,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Game Summon (8.7/10)": {
-      "fail_streak": 14224,
+      "fail_streak": 14250,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Gathering Games (9.2/10)": {
-      "fail_streak": 16,
+      "fail_streak": 2,
       "last_error": "HTTP 403",
-      "warned": true
+      "warned": false
     },
     "Goblin Gaming - Northwich (9.7/10)": {
-      "fail_streak": 12192,
+      "fail_streak": 12218,
       "last_error": "HTTP 403",
       "warned": true
     },
     "JustPlay - Liverpool (9.5/10)": {
-      "fail_streak": 87,
+      "fail_streak": 113,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Magic Madhouse (9.5/10)": {
-      "fail_streak": 14224,
+      "fail_streak": 14250,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Obsidia TCG (8.8/10)": {
-      "fail_streak": 130,
+      "fail_streak": 22,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Sports Cards Direct (8.5/10)": {
-      "fail_streak": 58,
+      "fail_streak": 84,
       "last_error": "HTTP 403",
       "warned": true
     },
     "TGC Collectables (9.6/10)": {
-      "fail_streak": 1,
+      "fail_streak": 27,
       "last_error": "HTTP 403",
-      "warned": false
+      "warned": true
     },
     "The Card Vault (9.3/10)": {
-      "fail_streak": 30,
+      "fail_streak": 56,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Total Cards - One Piece": {
-      "fail_streak": 73,
+      "fail_streak": 99,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Travelling Man (9.9/10)": {
-      "fail_streak": 18,
+      "fail_streak": 44,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Unicorn Cards (8.4/10)": {
-      "fail_streak": 5322,
-      "last_error": "Failed to perform, curl: (35) Recv failure: Connection reset by peer. See https://curl.se/libcurl/c/libcurl-errors.html ",
+      "fail_streak": 5348,
+      "last_error": "HTTP 404",
       "warned": true
     },
     "Zatu - One Piece Boxes": {
-      "fail_streak": 1382,
+      "fail_streak": 1408,
       "last_error": "HTTP 403",
       "warned": true
     },
     "Zatu - One Piece Pre-orders": {
-      "fail_streak": 1382,
+      "fail_streak": 1408,
       "last_error": "HTTP 403",
       "warned": true
     }
